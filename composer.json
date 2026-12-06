@@ -1,0 +1,58 @@
+{
+    "name": "misaf/vendra-custom-page-api",
+    "description": "API services for the vendra-custom-page module",
+    "license": "MIT",
+    "type": "vendra-module",
+    "keywords": [
+        "laravel",
+        "filamentphp",
+        "misaf",
+        "vendra",
+        "custom-page-api"
+    ],
+    "authors": [
+        {
+            "name": "Ehsan Mahmoodi",
+            "email": "misaf.1990@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "homepage": "https://github.com/misaf/vendra-custom-page-api",
+    "support": {
+        "issues": "https://github.com/misaf/vendra-custom-page-api/issues",
+        "source": "https://github.com/misaf/vendra-custom-page-api"
+    },
+    "require": {
+        "php": "^8.4",
+        "illuminate/support": "^13.0",
+        "misaf/vendra-api": "self.version",
+        "misaf/vendra-custom-page": "self.version",
+        "misaf/vendra-multimedia-api": "self.version",
+        "spatie/laravel-package-tools": "^1.93.1"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "autoload": {
+        "psr-4": {
+            "Misaf\\VendraCustomPageApi\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true,
+            "phpstan/extension-installer": true
+        },
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Misaf\\VendraCustomPageApi\\Providers\\CustomPageApiServiceProvider"
+            ]
+        }
+    },
+    "$schema": "https://getcomposer.org/schema.json"
+}
